@@ -17,3 +17,5 @@
 7. Return to your ToaruOS-NIH source directory and `make ext-freetype` to build the Freetype extension.
 8. Install fonts to `base/usr/share/fonts` - you can get these from the ToaruOS mainline repository.
 9. Run `make run` and confirm that the terminal starts and uses Freetype for rendering.
+
+Newer Freetype defaults to a different renderer. To get the same classic hinted rendering as ToaruOS mainline, you can set `FREETYPE_PROPERTIES=truetype:interpreter-version=35 cff:no-stem-darkening=1 autofitter:warping=1` (within ToaruOS).
