@@ -2,7 +2,7 @@
 1. Obtain Freetype sources. This been tested with Freetype 2.9.1, so that is recommended.
 2. Patch `builds/unix/config.sub` to support ToaruOS:
 
-   Find the line `| -aos* | -aros* | -cloudabi* | -sortix* \` and add a new line `| -toaru *\` after it.
+   Find the line `| -aos* | -aros* | -cloudabi* | -sortix* \` and add a new line `| -toaru * \` after it.
 3. Configure in a new directory:
 
    ```sh
